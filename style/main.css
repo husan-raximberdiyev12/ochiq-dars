@@ -1,0 +1,43 @@
+* {
+  box-sizing: border-box;
+}
+
+header {
+  background-color: #FAEDDF;
+}
+
+body {
+  margin: 0;
+}
+
+.container {
+  width: 1440px;
+  padding: 0 20px;
+  margin: 0 auto;
+}
+
+ul {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 33px;
+  text-align: center;
+}
+
+li {
+  margin: 0;
+  padding-left: 0;
+  list-style-type: none;
+}
+
+.box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}/*# sourceMappingURL=main.css.map */
